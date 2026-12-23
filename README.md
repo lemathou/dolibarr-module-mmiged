@@ -1,6 +1,8 @@
 # MMIGED — GED MMI : classement, indexation et gestion des documents.
 
-> Module Dolibarr **MMIGED** (version 1.0), branche `20.0`.
+> ⚠️ **Module non fini — version 0.1-dev, en cours de développement.**
+> Ne pas l'utiliser en production : ses fonctionnalités sont incomplètes et peuvent changer sans préavis.
+> **Unfinished module — version 0.1-dev, under development. Not for production use.**
 
 ## Fonctionnalités
 
